@@ -3,13 +3,14 @@ shifted
 # general rule tailcorrections
 no
 # number of defined interactions
-124
+125
 # type,        interaction,  epsilon [K],  sigma [A] IMPORTANT: define shortest matches first, so that more specific ones overwrites these
 C_             lennard-jones    52.83806  3.43085      // UFF A.K. Rappé et al., J. Am. Chem. Soc. 1992, 114, 10024-10035. 
 O_             lennard-jones    30.19317  3.11815      //
 H_             lennard-jones    22.14166  2.57113      //
 N_             lennard-jones    34.72215  3.26069      //
 F_             lennard-jones    25.16098  2.99698      //
+Li_            lennard-jones    12.58049  2.18359      // D = 0.025 kcal/mol, x = 2.451 A
 Na_            lennard-jones    15.09659  2.65755      //
 Mg_            lennard-jones    55.85737  2.69141      //
 Al_            lennard-jones   254.12588  4.00815      //
@@ -22,7 +23,7 @@ Ca_            lennard-jones   119.76626  3.02816      //
 Sc_            lennard-jones     9.56117  2.93551      //
 Ti_            lennard-jones     8.55473  2.82860      //
 V_             lennard-jones     8.05151  2.80099      //
-Cr_            lennard-jones     7.54829  2.93187      //
+Cr_            lennard-jones     7.54829  2.69319      //
 Mn_            lennard-jones     6.54185  2.63795      //
 Fe_            lennard-jones     6.54185  2.59430      //
 Co_            lennard-jones     7.04507  2.55866      //
@@ -30,7 +31,7 @@ Ni_            lennard-jones     7.54829  2.52481      //
 Cu_            lennard-jones     2.51610  3.11369      //
 Zn_            lennard-jones    62.39923  2.46155      //
 Zr_            lennard-jones    34.72215  2.78317      //
-Mo_            lennard-jones    29.68995  2.71902      //
+Mo_            lennard-jones    28.18030  2.71902      //
 B_             lennard-jones    90.57952  3.63754      //
 Be_            lennard-jones    42.77366  2.44552      //
 Ga_            lennard-jones   208.83612  3.90481      //
