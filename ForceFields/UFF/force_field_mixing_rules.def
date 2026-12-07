@@ -3,12 +3,20 @@ shifted
 # general rule tailcorrections
 no
 # number of defined interactions
-125
+133
 # type,        interaction,  epsilon [K],  sigma [A] IMPORTANT: define shortest matches first, so that more specific ones overwrites these
 C_             lennard-jones    52.83806  3.43085      // UFF A.K. Rappé et al., J. Am. Chem. Soc. 1992, 114, 10024-10035. 
+C_Ar           lennard-jones   52.83806  3.43085      // alias of C_ (CGenFF / typed-CIF labels)
+C_2            lennard-jones   52.83806  3.43085      // alias of C_ (CGenFF / typed-CIF labels)
+CG2R61         lennard-jones   52.83806  3.43085      // alias of C_ (CGenFF / typed-CIF labels)
 O_             lennard-jones    30.19317  3.11815      //
+O_k            lennard-jones   30.19317  3.11815      // alias of O_ (CGenFF / typed-CIF labels)
+O_g            lennard-jones   30.19317  3.11815      // alias of O_ (CGenFF / typed-CIF labels)
 H_             lennard-jones    22.14166  2.57113      //
+HGR62          lennard-jones   22.14166  2.57113      // alias of H_ (CGenFF / typed-CIF labels)
+H_Ar           lennard-jones   22.14166  2.57113      // alias of H_ (CGenFF / typed-CIF labels)
 N_             lennard-jones    34.72215  3.26069      //
+NG2R60         lennard-jones   34.72215  3.26069      // alias of N_ (CGenFF / typed-CIF labels)
 F_             lennard-jones    25.16098  2.99698      //
 Li_            lennard-jones    12.58049  2.18359      // D = 0.025 kcal/mol, x = 2.451 A
 Na_            lennard-jones    15.09659  2.65755      //

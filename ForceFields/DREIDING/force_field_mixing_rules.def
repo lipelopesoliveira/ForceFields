@@ -3,13 +3,18 @@ shifted
 # general rule tailcorrections
 no
 # number of defined interactions
-52
+57
 # type,        interaction,  epsilon [K],  sigma [A] IMPORTANT: define shortest matches first, so that more specific ones overwrites these
 H_             lennard-jones   7.648938   2.84642      // DREIDING  S.L. Mayo et al., J. Phys. Chem. 1990, 94, 8897-8909.
+H_Ar           lennard-jones   7.648938  2.84642      // alias of H_ (CGenFF / typed-CIF labels)
 B_             lennard-jones    47.8058   3.58141      // DREIDING
 C_             lennard-jones    47.8562   3.47299      // DREIDING
+C_Ar           lennard-jones    47.8562  3.47299      // alias of C_ (CGenFF / typed-CIF labels)
+C_2            lennard-jones    47.8562  3.47299      // alias of C_ (CGenFF / typed-CIF labels)
 N_             lennard-jones    38.9492   3.26256      // DREIDING
 O_             lennard-jones    48.1581   3.03315      // DREIDING 
+O_g            lennard-jones    48.1581  3.03315      // alias of O_ (CGenFF / typed-CIF labels)
+O_k            lennard-jones    48.1581  3.03315      // alias of O_ (CGenFF / typed-CIF labels)
 F_             lennard-jones    36.4834   3.09320      // DREIDING
 Al_            lennard-Jones   155.9981   3.91105      // DREIDING
 S_             lennard-jones   173.1075   3.59032      // DREIDING

@@ -1,11 +1,16 @@
 #number of pseudo atoms
-52
+57
 #type      print   as    chem  oxidation   mass        charge   polarization B-factor radii  connectivity anisotropic anisotropic-type   tinker-type
 H          yes     H     H     0           1.00794    0.0      0.0          1.0      0.250  0            0           relative           0
+H_Ar       yes     H     H     0           1.00794    0.0      0.0          1.0      0.250  0            0           relative           0
 B          yes     B     B     0          10.81100    0.0      0.0          1.0      0.850  0            0           relative           0
 C          yes     C     C     0          12.01070    0.0      0.0          1.0      0.700  0            0           relative           0
+C_Ar       yes     C     C     0          12.01070    0.0      0.0          1.0      0.700  0            0           relative           0
+C_2        yes     C     C     0          12.01070    0.0      0.0          1.0      0.700  0            0           relative           0
 N          yes     N     N     0          14.00674    0.0      0.0          1.0      0.650  0            0           relative           0
 O          yes     O     O     0          15.99940    0.0      0.0          1.0      0.600  0            0           relative           0
+O_g        yes     O     O     0          15.99940    0.0      0.0          1.0      0.600  0            0           relative           0
+O_k        yes     O     O     0          15.99940    0.0      0.0          1.0      0.600  0            0           relative           0
 F          yes     F     F     0          18.99840    0.0      0.0          1.0      0.500  0            0           relative           0
 Al         yes    Al    Al     0          26.98200    0.0      0.0          1.0      1.250  0            0           relative           0
 Si         yes    Si    Si     0          28.08500    0.0      0.0          1.0      1.100  0            0           relative           0
