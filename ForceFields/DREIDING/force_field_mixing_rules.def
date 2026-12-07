@@ -35,11 +35,11 @@ Te_            lennard-jones   286.8352   3.76850      // DREIDING
 He             lennard-jones    10.9000   2.64000      // J.O. Hirschfelder et al., Molecular Theory of Gases and Liquids, Wiley, New York, 1954, p. 1114.
 O_co2          lennard-jones    79.0000   3.05000      // J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001).
 C_co2          lennard-jones    27.0000   2.80000      // idem
-N_n2           lennard-jones    38.2980   3.30600      // A. Martin-Calvo et al. , Phys. Chem. Chem. Phys. 2011, 13, 11165-11174.
+N_n2           lennard-jones    36.0000   3.31000      // TraPPE: J.J. Potoff, and J.I. Siepmann, AIChE J. 47, 1676-1682 (2001).
 N_com          none                                    // idem
-O_o2           lennard-jones    53.0230   3.04500      // idem
+O_o2           lennard-jones    49.0000   3.02000      // TraPPE: L. Zhang, and J.I. Siepmann, Theor. Chem. Acc. 115, 391-397 (2006).
 O_com          none                                    // idem
-Ar             lennard-jones   124.0700   3.38000      // idem
+Ar             lennard-jones   124.0700   3.38000      // A. Martin-Calvo et al. , Phys. Chem. Chem. Phys. 2011, 13, 11165-11174.
 CH4            lennard-jones   148.0000   3.73000      // M.G. Martin, and J.I. Siepmann, J. Phys. Chem. B 102, 2569-2577 (1998)
 H_h2           none                                    // Paula García-Holley et al., ACS Energy Lett. 2018, 3, 3, 748–754
 H_com          feynman-hibbs-lennard-jones    36.7000   2.95800    1.008  //
